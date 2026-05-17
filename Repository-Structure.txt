@@ -1,0 +1,9 @@
+barcode-scanner-termux/
+├── README.md                 ✅ Dokumentasi lengkap
+├── barcode_scanner.py        ✅ Program utama
+├── requirements.txt          ✅ Dependencies
+├── install.sh               ✅ Script instalasi
+├── LICENSE                  ✅ Lisensi MIT
+├── .gitignore              ✅ File ignored
+└── examples/
+    └── sn_list_sample.xlsx  ✅ Contoh file master list
